@@ -42,6 +42,7 @@ then execute the following command:
   BSD 2.0
 # About the author
   news: going to participate in the RoboCup@home 2015 held in China!  
-  check our robot in youtube: <a href="http://www.youtube.com/watch?feature=player_embedded&v=2QPGgHWVzUU
+  check our robot in youtube:  
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=2QPGgHWVzUU
 " target="_blank"><img src="http://img.youtube.com/vi/2QPGgHWVzUU/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="1000" height="750" border="10" /></a>
