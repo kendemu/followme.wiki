@@ -44,5 +44,5 @@ then execute the following command:
   news: going to participate in the RoboCup@home 2015 held in China!  
   check our robot in youtube:  
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=2QPGgHWVzUU
-" target="_blank"><img src="http://img.youtube.com/vi/2QPGgHWVzUU/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="1000" height="750" border="10" /></a>
+" target="_blank"><img src="https://scontent.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/c0.56.851.315/p851x315/11665510_1600666110213352_6901776982979633872_n.png?oh=84a4828ece56e4134d3210cb076d4733&oe=55E88FCA" 
+alt="home supportive robot Mini"/></a>
