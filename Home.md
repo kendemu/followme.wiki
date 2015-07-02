@@ -9,16 +9,15 @@ This software uses 3 algorithms to track&detect people:
 1. **CamShift** : to detect people with color histogram features  
 2. **Propotional Navigation** : to track people robust,  using the mechanism of the missile tracking  
 3. **PD control** : to track people safely and robust. It is robust for the sudden change of the operator speed.  
- 
 The robot tries to sustain the constant distance between to the people when walking.
-Benchmarked in RoboCup Japan Open@home SPL league, scored 181 points.
+Benchmarked in RoboCup Japan Open@home SPL league, scored 181 points.  
+http://www.robocup2015.org/  
 
-http://www.robocup2015.org/
 
 # Hardware Dependencies
-1. Turtlebot 2 Kobuki
+1. Turtlebot 2 Kobuki  
+2. kinect V1 for xbox 360(not in sell anymore)  
 
-2. kinect V1 for xbox 360(not in sell anymore)
 
 # Software Dependencies
 1. OS : Ubuntu 14.04 LTS
